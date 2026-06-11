@@ -1,10 +1,6 @@
 from selenium.webdriver.common.by import By
 
 class TestLocators:
-    BASE_URL = "https://stellarburgers.education-services.ru/"
-    LOGIN_URL = "https://stellarburgers.education-services.ru/login"
-    REGISTER_URL = "https://stellarburgers.education-services.ru/register"
-    FORGOT_PASSWORD_URL = "https://stellarburgers.education-services.ru/forgot-password"
 
     MAIN_LOGIN_BUTTON = (By.XPATH, ".//button[text()='Войти в аккаунт']") # Кнопка "Войти в аккаунт" на главной странице
     HEADER_PERSONAL_ACCOUNT_BUTTON = (By.XPATH, ".//a[@href='/account']") # Кнопка "Личный кабинет" в шапке
