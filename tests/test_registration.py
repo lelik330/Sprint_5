@@ -25,3 +25,4 @@ class TestRegistration:
         driver.find_element(*TestLocators.REG_REGISTER_BUTTON).click()
         error_message = WebDriverWait(driver, 5).until(EC.visibility_of_element_located(TestLocators.REG_PASSWORD_ERROR))
         assert error_message.is_displayed()
+

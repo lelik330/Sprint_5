@@ -30,3 +30,4 @@ class TestNavigation:
         exit_button.click()
         WebDriverWait(logged_in_driver,10).until(EC.url_to_be(LOGIN_URL))
         assert logged_in_driver.current_url == LOGIN_URL
+

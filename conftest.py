@@ -32,7 +32,6 @@ def registered_user(driver):
         "password": password
     }
 
-
 @pytest.fixture
 def logged_in_driver(driver, registered_user):
     driver.find_element(*TestLocators.LOGIN_EMAIL_INPUT).send_keys(registered_user["email"])

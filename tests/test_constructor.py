@@ -25,3 +25,4 @@ class TestConstructor:
         tab_buns.click() 
         WebDriverWait(driver, 5).until(lambda d: "tab_tab_type_current" in tab_buns.get_attribute("class"))
         assert "tab_tab_type_current" in tab_buns.get_attribute("class")
+

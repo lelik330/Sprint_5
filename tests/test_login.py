@@ -36,3 +36,4 @@ class TestLogin:
         WebDriverWait(driver, 10).until(EC.element_to_be_clickable(TestLocators.FORGOT_LOGIN_LINK)).click()
         current_url = self.login(driver,registered_user)
         assert current_url == BASE_URL
+
